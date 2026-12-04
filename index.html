@@ -189,7 +189,8 @@
         .app-box { border: 1px solid var(--border-color); border-radius: 12px; padding: 25px 20px; background: var(--white); transition: all 0.3s; display: flex; flex-direction: column; justify-content: space-between; }
         .app-box:hover { transform: translateY(-5px); border-color: var(--gold); box-shadow: 0 10px 25px rgba(0,0,0,0.05); }
         .app-icon { font-size: 2.5rem; color: var(--primary-green); margin-bottom: 15px; }
-        .app-title { font-size: 1.25rem; font-weight: 700; margin-bottom: 15px; color: var(--text-dark); }
+        .app-title { font-size: 1.25rem; font-weight: 700; margin-bottom: 10px; color: var(--text-dark); }
+        .app-sub { font-size: 0.9rem; color: var(--text-gray); margin-bottom: 15px; line-height: 1.5; }
         
         .btn-outline { display: block; padding: 10px; margin-top: 10px; border: 1px solid var(--primary-green); border-radius: 8px; text-decoration: none; color: var(--primary-green); font-weight: 600; transition: all 0.3s; }
         .btn-outline:hover { background: var(--primary-green); color: var(--white); }
@@ -440,6 +441,18 @@
                         <a href="/auqaat/" class="btn-outline" target="_blank"><i class="fas fa-external-link-alt"></i> <span data-i18n="btn_open">تصفح التطبيق</span></a>
                     </div>
                 </div>
+
+                <!-- Project 6: Jamia Islamia Dariyabad -->
+                <div class="app-box">
+                    <div>
+                        <div class="app-icon"><i class="fas fa-university"></i></div>
+                        <div class="app-title" data-i18n="proj_jamia">الجامعة الإسلامية بدريا آباد</div>
+                        <div class="app-sub" data-i18n="proj_jamia_sub">الموقع الرسمي للجامعة (تصميم وتطوير)</div>
+                    </div>
+                    <div>
+                        <a href="https://jidariyabad.in" class="btn-outline" target="_blank" rel="noopener"><i class="fas fa-globe"></i> <span data-i18n="btn_visit_site">زيارة الموقع</span></a>
+                    </div>
+                </div>
             </div>
         </div>
 
@@ -484,7 +497,9 @@
                 "skill_1": "الخطابة والتدريس", "skill_2": "كتابة المقالات والترجمة", "skill_3": "تطوير تطبيقات الأندرويد", "skill_4": "المكتبة الشاملة وجامع خادم الحرمين", "skill_5": "إتقان برامج الأوفيس (وورد، إكسل)",
                 "sec_projects": "المشاريع الرقمية",
                 "proj_auqaat": "أوقات الصلاة (تقويم بهتكل)",
-                "btn_web": "الموقع", "btn_app": "التطبيق", "btn_open": "تصفح التطبيق",
+                "proj_jamia": "الجامعة الإسلامية بدريا آباد",
+                "proj_jamia_sub": "الموقع الرسمي للجامعة (تصميم وتطوير)",
+                "btn_web": "الموقع", "btn_app": "التطبيق", "btn_open": "تصفح التطبيق", "btn_visit_site": "زيارة الموقع",
                 "sec_contact": "تواصل معي",
                 "social_email": "البريد",
                 "footer_rights": "جميع الحقوق محفوظة"
@@ -506,7 +521,9 @@
                 "skill_1": "خطابت اور تدریس", "skill_2": "مقالہ نگاری اور ترجمہ", "skill_3": "اینڈرائڈ ایپ ڈیولپمنٹ", "skill_4": "مکتبہ شاملہ اور جامع خادم الحرمین", "skill_5": "ایم ایس آفس (ورڈ، ایکسل)",
                 "sec_projects": "ڈیجیٹل پراجیکٹس",
                 "proj_auqaat": "اوقاتِ نماز (بھٹکل چارٹ)",
-                "btn_web": "ویب سائٹ", "btn_app": "ایپ ڈاؤنلوڈ", "btn_open": "ویب ایپ کھولیں",
+                "proj_jamia": "جامعہ اسلامیہ دریا آباد",
+                "proj_jamia_sub": "جامعہ کی آفیشل ویب سائٹ (ڈیزائن و ڈیولپمنٹ)",
+                "btn_web": "ویب سائٹ", "btn_app": "ایپ ڈاؤنلوڈ", "btn_open": "ویب ایپ کھولیں", "btn_visit_site": "ویب سائٹ دیکھیں",
                 "sec_contact": "رابطہ کریں",
                 "social_email": "ای میل",
                 "footer_rights": "جملہ حقوق محفوظ ہیں"
@@ -528,7 +545,9 @@
                 "skill_1": "Public Speaking & Teaching", "skill_2": "Article Writing & Translation", "skill_3": "Android App Development", "skill_4": "Maktaba Shamela Proficiency", "skill_5": "MS Office (Word, Excel)",
                 "sec_projects": "Digital Projects",
                 "proj_auqaat": "Prayer Times (Bhatkal Chart)",
-                "btn_web": "Website", "btn_app": "Play Store", "btn_open": "Open Web App",
+                "proj_jamia": "Jamia Islamia Dariyabad",
+                "proj_jamia_sub": "Official Institutional Website (Designed & Developed)",
+                "btn_web": "Website", "btn_app": "Play Store", "btn_open": "Open Web App", "btn_visit_site": "Visit Website",
                 "sec_contact": "Get in Touch",
                 "social_email": "Email",
                 "footer_rights": "All Rights Reserved"
@@ -553,6 +572,25 @@
         }
 
         setLanguage('ar');
+    </script>
+
+    <!-- Firebase SDK & Analytics -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
+        import { getAnalytics } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-analytics.js";
+
+        const firebaseConfig = {
+            apiKey: "AIzaSyCXBEtsZp5aAMdbQAefgQh5PaDFgHZnkNc",
+            authDomain: "abuumair-in.firebaseapp.com",
+            projectId: "abuumair-in",
+            storageBucket: "abuumair-in.firebasestorage.app",
+            messagingSenderId: "68451705859",
+            appId: "1:68451705859:web:ffb28150f00efb33471a36",
+            measurementId: "G-L25FR798XX"
+        };
+
+        const app = initializeApp(firebaseConfig);
+        const analytics = getAnalytics(app);
     </script>
 </body>
 </html>
