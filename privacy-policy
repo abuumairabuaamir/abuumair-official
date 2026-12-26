@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>سياسة الخصوصية — التعاملات النبوية</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 20px; line-height: 1.8; color: #1f2421; background: #f9f9f6; }
+    h1, h2 { color: #0f5132; font-weight: 600; }
+    .card { background: #fff; border: 1px solid #e2dfd3; border-radius: 14px; padding: 24px; margin-bottom: 24px; }
+    .en { direction: ltr; text-align: left; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>سياسة الخصوصية — تطبيق «التعاملات النبوية»</h1>
+    <p>تاريخ التحديث: ٢٠٢٦م</p>
+    <p>تطبيق <strong>«التعاملات النبوية»</strong> (<code>com.taamulat.nabawiyyah</code>) تطبيق قراءة علمي مجاني بالكامل، خالٍ من الإعلانات، ولا يتطلب تسجيل دخول.</p>
+    <h2>١. جمع البيانات ومشاركتها</h2>
+    <p>لا يجمع التطبيق ولا يخزن ولا يشارك أي بيانات شخصية أو موقع جغرافي أو معرفات جهاز أو تحليلات استخدام، كما أن التطبيق يعمل دون اتصال بالإنترنت ولا يطلب إذن الوصول إلى الإنترنت.</p>
+    <h2>٢. التخزين المحلي</h2>
+    <p>تُحفَظ تفضيلات القراءة (اللغة، السمة، حجم الخط، العلامات المرجعية، وآخر موضع قراءة) محلياً على جهاز المستخدم فقط ولا تغادر الجهاز إطلاقاً.</p>
+  </div>
+  <div class="card en">
+    <h1>Privacy Policy — At-Ta'amulat An-Nabawiyyah</h1>
+    <p>Last updated: 2026</p>
+    <p><strong>At-Ta'amulat An-Nabawiyyah</strong> (<code>com.taamulat.nabawiyyah</code>) is a free, ad-free, login-free offline Islamic book reader.</p>
+    <h2>1. Data Collection & Sharing</h2>
+    <p>The app does not collect, transmit, store remotely, or share any personal data, analytics, or device identifiers. It operates 100% offline and does not request the Android <code>INTERNET</code> permission.</p>
+    <h2>2. Local Storage</h2>
+    <p>Reading preferences (language, theme, font size, bookmarks, and last-read position) are stored strictly on your own device and never leave it.</p>
+  </div>
+</body>
+</html>
